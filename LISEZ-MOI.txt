@@ -1,0 +1,6 @@
+BLESSED LADY SKINCARE
+=====================
+Tous les fichiers sont au même niveau (pas de dossier) pour faciliter l'envoi depuis un téléphone.
+Application Node.js 22 + PostgreSQL. Démarrage : npm install puis npm start.
+Variables : DATABASE_URL (base PostgreSQL), ADMIN_CODE (code d'accès à la boutique).
+Sur Render : New > Blueprint, avec ce dépôt (render.yaml crée tout).

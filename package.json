@@ -1,0 +1,1 @@
+{"name":"blessed-lady","version":"0.1.0","private":true,"engines":{"node":">=22"},"scripts":{"start":"node server.js"},"dependencies":{"pg":"^8.13.0"}}
